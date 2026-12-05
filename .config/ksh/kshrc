@@ -1,0 +1,5 @@
+# $ENV file for ksh93 interactive shells (ENV default ~/.kshrc) — Cosmos ksh package.
+# Upstream PS1 default: '$ '.
+PS1='$ '
+HISTFILE=~/.sh_history
+HISTSIZE=1000
