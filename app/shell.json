@@ -1,0 +1,12 @@
+{
+  "shell": "ksh",
+  "prompt": "$",
+  "description": "KornShell for Cosmos: Bourne + C-shell features, advanced scripting.",
+  "features": [
+    "scripting",
+    "aliases",
+    "job-control"
+  ],
+  "upstream_prompt": "$ (ksh93 PS1 default)",
+  "upstream_source": "ksh93 man: PS1 default"
+}

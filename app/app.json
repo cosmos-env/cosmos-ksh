@@ -1,0 +1,11 @@
+{
+  "id": "com.cosmos.shell.ksh",
+  "name": "KornShell (ksh)",
+  "version": "1.0.0",
+  "kind": "shell",
+  "entry": "index.html",
+  "permissions": [],
+  "provides": [
+    "ksh"
+  ]
+}
